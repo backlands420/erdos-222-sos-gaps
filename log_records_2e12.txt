@@ -1,0 +1,11 @@
+contiguous coverage [0, 2000000000000); sums of two squares in [1, 2000000000000): 293632635690
+largest gap inside chunks: 125
+record gap 105 after 6067500388 (next 6067500493)
+record gap 107 after 99951600293 (next 99951600400)
+record gap 112 after 133858454292 (next 133858454404)
+record gap 116 after 706420676180 (next 706420676296)
+record gap 117 after 942685585700 (next 942685585817)
+record gap 119 after 1147036491089 (next 1147036491208)
+record gap 121 after 1379086399249 (next 1379086399370)
+record gap 125 after 1817480166581 (next 1817480166706)
+max gap with both ends below 2000000000000: 125
